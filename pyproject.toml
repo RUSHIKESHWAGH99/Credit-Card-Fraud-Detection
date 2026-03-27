@@ -1,0 +1,25 @@
+[project]
+name = "credit-card-fraud-detection"
+version = "0.1.0"
+description = "Credit Card Fraud Detection using Machine Learning with SMOTE for imbalanced data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "imbalanced-learn",
+    "pydantic",
+    "pydantic-settings",
+    "jupyter",
+    "ipykernel",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fraud", "infra"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
